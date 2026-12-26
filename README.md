@@ -110,3 +110,11 @@ An Artificial Intelligence and Data Science project for practical machine learni
 ---
 
 **EcoSort AI — Making Waste Segregation Smarter! ♻️**
+
+## 📸 Application Screenshots
+
+### Home Dashboard
+![EcoSort AI Dashboard](screenshots/dashboard.png)
+
+### AI Waste Scanner
+![Waste Scanner](screenshots/waste_scanner.png)
