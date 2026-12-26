@@ -1,0 +1,3 @@
+from recycling_finder import show_recycling_finder
+
+show_recycling_finder()

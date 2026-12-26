@@ -1,0 +1,49 @@
+
+# ==============================
+# PYTHON CACHE
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==============================
+# VIRTUAL ENVIRONMENTS
+# ==============================
+.venv/
+venv/
+env/
+
+# ==============================
+# DATASET
+# ==============================
+dataset/
+
+# ==============================
+# SCAN HISTORY
+# ==============================
+scan_history.csv
+
+# ==============================
+# TEMPORARY AUDIO FILES
+# ==============================
+voice_test.mp3
+*.tmp
+*.log
+
+# ==============================
+# SECRETS
+# ==============================
+.env
+secrets.toml
+.streamlit/secrets.toml
+
+# ==============================
+# SYSTEM FILES
+# ==============================
+.DS_Store
+Thumbs.db
+
+# Old model backups
+models/ecosort_cnn_backup.pth
+models/ecosort_model.pth
+models/ecosort_resnet18.pth
